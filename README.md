@@ -6,7 +6,7 @@ The button overlaps the **View Config** button in the WatchGuard portal. This ex
 
 > Unofficial. Not affiliated with or endorsed by WatchGuard.
 
-![Uploading image.png…]()
+<img width="378" height="294" alt="image" src="https://github.com/user-attachments/assets/5998e8c5-8668-494e-81af-ed4ba830825b" />
 
 ## Features
 
