@@ -6,7 +6,7 @@ The button overlaps the **View Config** button in the WatchGuard portal. This ex
 
 > Unofficial. Not affiliated with or endorsed by WatchGuard.
 
-![Popup showing active state](docs/screenshot.png)
+![Uploading image.png…]()
 
 ## Features
 
