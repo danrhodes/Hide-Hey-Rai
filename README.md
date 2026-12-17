@@ -77,7 +77,3 @@ Install.ps1    Copies extension to %LOCALAPPDATA%\HideHeyRai
 Uninstall.bat
 Uninstall.ps1
 ```
-
-## License
-
-MIT. Add a `LICENSE` file before publishing.
