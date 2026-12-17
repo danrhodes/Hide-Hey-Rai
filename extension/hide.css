@@ -1,0 +1,3 @@
+html[data-hide-rai="on"] button[data-testid="hey-rai-launcher"] {
+  display: none !important;
+}
